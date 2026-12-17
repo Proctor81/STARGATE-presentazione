@@ -1,5 +1,5 @@
 <p align="center">
-  <sub>PROTOTIPO PERSONALE · 17 DICEMBRE 2026</sub>
+  <sub>PROTOTYPE · 16 December 2026</sub>
 </p>
 
 <p align="center">
