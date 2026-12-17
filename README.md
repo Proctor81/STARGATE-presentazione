@@ -14,10 +14,7 @@
 
 ---
 
-<p align="center"><sub>PAOLO CICCOLELLA / GUIDA OPERATIVA</sub></p>
+### Patent Pending
+**STARGATE’s core system** is based on a hybrid classical–quantum process that is currently the subject of a pending Italian patent application.
 
-<h2 align="center">Guida di sviluppo del prototipo</h2>
-
-<p align="center">Dieci milestone, prompt per GitHub Copilot e collaudo finale</p>
-
-<p align="center"><strong>Designed for Apple Silicon</strong></p>
+Ciccolella, P. (2026). *Patent Application: HYBRID CLASSICAL-QUANTUM PROCESS FOR THE IN SILICO RECOMBINATION OF PLANT GENOMES WITH EVALUATION BY MEANS OF ARTIFICIAL INTELLIGENCE* (Patent). Zenodo. [https://doi.org/10.5281/zenodo.24345728](https://doi.org/10.5281/zenodo.24345728)
