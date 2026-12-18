@@ -6,10 +6,18 @@
   <img src="STARGATE_UI/logo.png" alt="STARGATE" width="720">
 </p>
 
-<h1 align="center">Transform your Mac into a<br>quantum computer for Biology.</h1>
+<h1 align="center">STARGATE</h1>
 
 <p align="center">
-  Artificial Intelligence · Quantum Computing · Life Sciences
+  <strong>Quantum Genomics Laboratory</strong>
+</p>
+
+<p align="center">
+  <em>Artificial Intelligence · Quantum Computing · Life Sciences</em>
+</p>
+
+<p align="center">
+  <em>Designed for Apple Silicon</em>
 </p>
 
 ---
